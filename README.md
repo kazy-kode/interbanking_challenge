@@ -15,7 +15,6 @@ API para gestión de empresas y transferencias de interbanking implementada con 
 - [Arquitectura](#️-arquitectura)
 - [Modelos de Datos](#-modelos-de-datos)
 - [Validación de CUIT](#-validación-de-cuit)
-- [Tecnologías](#️-tecnologías)
 
 **AWS Lambda**
 - [Lambda (Diseño Teórico)](#️-aws-lambda-diseño-teórico)
@@ -194,16 +193,6 @@ Ver [aws-lambda/README.md](./aws-lambda/README.md) para:
 - Código de la función Lambda
 - Input/Output esperados
 - Integración con el sistema
-
----
-
-## 🛠️ Tecnologías
-
-- **NestJS** 11.x - Framework
-- **TypeScript** 5.x - Lenguaje
-- **Jest** - Testing
-- **class-validator** - Validación de DTOs
-- **UUID** - Generación de IDs
 
 ---
 
